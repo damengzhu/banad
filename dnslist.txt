@@ -2,9 +2,9 @@
 ! Title: 几十KB的轻量规则
 ! Homepage: https://github.com/damengzhu/banad
 ! by: 酷安@大萌主
-! Version: 20261202110143
-! Total Count: 4543
-! Update Time: 2026-12-02 11:01:43（北京时间）
+! Version: 20261202201409
+! Total Count: 4545
+! Update Time: 2026-12-02 20:14:09（北京时间）
 ||000123456789.online^
 ||000123456789.site^
 ||00xvppy.cn^
@@ -1139,6 +1139,7 @@
 ||dsqzk.cn^
 ||dstbekdf.xyz^
 ||dstbunkfw.xyz^
+||dstmsz.click^
 ||dt243100.com^
 ||dtckvpc.cn^
 ||dtfyhdghsd.online^
@@ -2817,6 +2818,7 @@
 ||pdxdxl.xyz^
 ||pdxubxc.cn^
 ||pejrq.xyz^
+||pemsrv.com^
 ||pengauto.cn^
 ||pepnsnq.cn^
 ||pexnjio.cn^
