@@ -1,9 +1,9 @@
 # Title: 几十KB的轻量规则
 # Homepage: https://github.com/damengzhu/banad
 # by: 酷安@大萌主
-# Version: 20261201193328
+# Version: 20261202110143
 # Total Count: 4538
-# Update Time: 2026-12-01 19:33:28（北京时间）
+# Update Time: 2026-12-02 11:01:43（北京时间）
 127.0.0.1 localhost
 ::1 localhost
 0.0.0.0 000123456789.online
