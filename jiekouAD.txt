@@ -6,6 +6,8 @@
 ! Total Count: 5930
 ! by: 酷安@大萌主
 ! domain name
+||pemsrv.com^
+||dstmsz.click^
 ||usnorbert.com^
 ||cloudflareinsights.com^
 ||reke.at.sohu.com^
