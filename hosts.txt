@@ -1,9 +1,9 @@
 # Title: 几十KB的轻量规则
 # Homepage: https://github.com/damengzhu/banad
 # by: 酷安@大萌主
-# Version: 20261230085642
-# Total Count: 4540
-# Update Time: 2026-12-30 08:56:42（北京时间）
+# Version: 20270101143347
+# Total Count: 4541
+# Update Time: 2027-01-01 14:33:47（北京时间）
 127.0.0.1 localhost
 ::1 localhost
 0.0.0.0 000123456789.online
@@ -3119,6 +3119,7 @@
 0.0.0.0 rpkcqtf.cn
 0.0.0.0 rppihz.xyz
 0.0.0.0 rpyor0k.xyz
+0.0.0.0 rqauqnr.com
 0.0.0.0 rqxtbr.xyz
 0.0.0.0 rr.tracker.mobiletracking.ru
 0.0.0.0 rrgapzw.cn

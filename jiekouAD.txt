@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: 轻量广告拦截规则
 ! Homepage: https://github.com/damengzhu/banad
-! Update Time: 2026-12-30 08:56:42（北京时间）
-! Version: 20261230085642
-! Total Count: 5933
+! Update Time: 2027-01-01 14:33:47（北京时间）
+! Version: 20270101143347
+! Total Count: 5934
 ! by: 酷安@大萌主
 ||rqauqnr.com^
 ! domain name
